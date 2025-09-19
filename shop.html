@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - MIRMIA Natural Wellness & Beauty</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO.png" alt="MIRMIA" class="logo-img">
+                    <span class="logo-text">MIRMIA</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">HOME</a></li>
+                <li><a href="shop.html" class="nav-link active">SHOP</a></li>
+                <li><a href="services.html" class="nav-link">SERVICES</a></li>
+                <li><a href="about.html" class="nav-link">ABOUT</a></li>
+                <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" class="nav-icon"><i class="fas fa-search"></i></a>
+                <a href="cart.html" class="nav-icon"><i class="fas fa-shopping-cart"></i></a>
+                <a href="#" class="nav-icon"><i class="fas fa-user"></i></a>
+            </div>
+            <button class="mobile-menu-toggle hamburger" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Shop Header -->
+    <section class="shop-header">
+        <div class="container">
+            <h1>Shop Our Products</h1>
+            <p>Discover our carefully curated collection of natural wellness and beauty products</p>
+        </div>
+    </section>
+
+    <!-- Filters and Categories -->
+    <section class="shop-filters">
+        <div class="container">
+            <div class="filter-container">
+                <div class="category-filters">
+                    <button class="filter-btn active" data-category="all">All Products</button>
+                    <button class="filter-btn" data-category="eyecare">Eye Care</button>
+                    <button class="filter-btn" data-category="beauty">Beauty</button>
+                    <button class="filter-btn" data-category="skincare">Skincare</button>
+                    <button class="filter-btn" data-category="personalcare">Personal Care</button>
+                    <button class="filter-btn" data-category="lipcare">Lip Care</button>
+                </div>
+                <div class="sort-filter">
+                    <select id="sort-select">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="name">Name: A to Z</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="shop-products">
+        <div class="container">
+            <div class="products-grid" id="products-grid">
+                <!-- Eye Care Products -->
+                <div class="product-card" data-category="eyecare">
+                    <div class="product-image">
+                        <img src="wellness_elixir.jpg" alt="MIRMIA Eye Serum" class="product-img">
+                        <div class="product-badge">Best Seller</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>MIRMIA Eye Serum</h3>
+                        <p class="product-description">Premium eye serum for delicate eye area care</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(24 reviews)</span>
+                        </div>
+                        <p class="product-price">$45.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Beauty Products -->
+                <div class="product-card" data-category="beauty">
+                    <div class="product-image">
+                        <img src="beauty_serum.jpg" alt="GLOW MIRMIA" class="product-img">
+                        <div class="product-badge">New</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>GLOW MIRMIA</h3>
+                        <p class="product-description">Luxurious beauty serum for radiant, glowing skin</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(31 reviews)</span>
+                        </div>
+                        <p class="product-price">$55.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image">
+                        <img src="immunity_boost.jpg" alt="MIRMIA Mix Flowers Lotion" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>MIRMIA Mix Flowers Lotion</h3>
+                        <p class="product-description">100% Natural flower lotion for gentle skin care</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(18 reviews)</span>
+                        </div>
+                        <p class="product-price">$35.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Personal Care Products -->
+                <div class="product-card" data-category="personalcare">
+                    <div class="product-image">
+                        <img src="essential_oil.jpg" alt="MIRMIA Deodorant Vanilla" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>MIRMIA Deodorant Vanilla</h3>
+                        <p class="product-description">Shea Butter, Coconut Milk, Vanilla Oil – 100% Natural</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(29 reviews)</span>
+                        </div>
+                        <p class="product-price">$28.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image">
+                        <img src="face_mask.jpg" alt="MIRMIA Mix Flowers Lotion" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>MIRMIA Mix Flowers Lotion</h3>
+                        <p class="product-description">100% Natural flower lotion for gentle skin care</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(27 reviews)</span>
+                        </div>
+                        <p class="product-price">$32.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image">
+                        <img src="moisturizer.jpg" alt="MIRMIA Mix Flowers Lotion" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>MIRMIA Mix Flowers Lotion</h3>
+                        <p class="product-description">100% Natural flower lotion for gentle skin care</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(35 reviews)</span>
+                        </div>
+                        <p class="product-price">$38.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Lip Care Products -->
+                <div class="product-card" data-category="lipcare">
+                    <div class="product-image">
+                        <img src="sunscreen.jpg" alt="MIRMIA Gloss" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>MIRMIA Gloss</h3>
+                        <p class="product-description">Natural gloss for beautiful, healthy lips</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(22 reviews)</span>
+                        </div>
+                        <p class="product-price">$22.00</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe for new product launches, exclusive offers, and wellness tips</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <a href="index.html" class="logo-link">
+                            <img src="LOGO.png" alt="MIRMIA" class="logo-img">
+                            <span class="logo-text">MIRMIA</span>
+                        </a>
+                    </div>
+                    <p>Natural wellness and beauty solutions for a healthier, more beautiful you.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/mirmia.mirmia/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for exclusive offers and wellness tips</p>
+                    <form class="footer-newsletter">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MIRMIA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="shop.js"></script>
+</body>
+</html>

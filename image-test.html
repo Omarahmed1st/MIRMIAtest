@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Loading Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #f0f8f5; }
+        .test-container { margin: 20px 0; padding: 20px; background: white; border-radius: 10px; }
+        .test-image { width: 200px; height: 200px; object-fit: cover; border: 2px solid #2d5a47; border-radius: 10px; margin: 10px; }
+        .error { color: red; font-weight: bold; }
+        .success { color: green; font-weight: bold; }
+        .info { color: #2d5a47; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>🔍 Image Loading Diagnostic Test</h1>
+    
+    <div class="test-container">
+        <h2>Test 1: Image in Root Directory</h2>
+        <p>Testing if images work when placed in the root directory:</p>
+        <img src="test_image.jpg" alt="Test Image" class="test-image" 
+             onload="this.nextElementSibling.innerHTML='<span class=success>✅ SUCCESS: Image loaded from root</span>'"
+             onerror="this.nextElementSibling.innerHTML='<span class=error>❌ FAILED: Cannot load image from root</span>'">
+        <div class="info">Loading...</div>
+    </div>
+    
+    <div class="test-container">
+        <h2>Test 2: Image in PIC Subdirectory</h2>
+        <p>Testing if images work from PIC subdirectory:</p>
+        <img src="PIC/wellness_elixir.jpg" alt="Wellness Elixir" class="test-image"
+             onload="this.nextElementSibling.innerHTML='<span class=success>✅ SUCCESS: Image loaded from PIC folder</span>'"
+             onerror="this.nextElementSibling.innerHTML='<span class=error>❌ FAILED: Cannot load image from PIC folder</span>'">
+        <div class="info">Loading...</div>
+    </div>
+    
+    <div class="test-container">
+        <h2>Test 3: Different Image Formats</h2>
+        <p>Testing different image files:</p>
+        
+        <h3>beauty_serum.jpg:</h3>
+        <img src="PIC/beauty_serum.jpg" alt="Beauty Serum" class="test-image"
+             onload="this.nextElementSibling.innerHTML='<span class=success>✅ beauty_serum.jpg loaded</span>'"
+             onerror="this.nextElementSibling.innerHTML='<span class=error>❌ beauty_serum.jpg failed</span>'">
+        <div class="info">Loading...</div>
+        
+        <h3>immunity_boost.jpg:</h3>
+        <img src="PIC/immunity_boost.jpg" alt="Immunity Boost" class="test-image"
+             onload="this.nextElementSibling.innerHTML='<span class=success>✅ immunity_boost.jpg loaded</span>'"
+             onerror="this.nextElementSibling.innerHTML='<span class=error>❌ immunity_boost.jpg failed</span>'">
+        <div class="info">Loading...</div>
+    </div>
+    
+    <div class="test-container">
+        <h2>Test 4: External Image (to verify browser works)</h2>
+        <p>Testing with an external image to verify the browser can load images:</p>
+        <img src="https://via.placeholder.com/200x200/2d5a47/ffffff?text=External+Test" alt="External Test" class="test-image"
+             onload="this.nextElementSibling.innerHTML='<span class=success>✅ External image loaded - browser works</span>'"
+             onerror="this.nextElementSibling.innerHTML='<span class=error>❌ External image failed - browser issue</span>'">
+        <div class="info">Loading...</div>
+    </div>
+    
+    <div class="test-container">
+        <h2>Instructions:</h2>
+        <ol>
+            <li>Open this file in your browser: <code>image-test.html</code></li>
+            <li>Check which tests pass and which fail</li>
+            <li>The results will help us identify the exact issue</li>
+        </ol>
+    </div>
+</body>
+</html>
